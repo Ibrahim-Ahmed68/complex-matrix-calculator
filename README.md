@@ -2,6 +2,19 @@
 
 A C++ console program that performs operations on matrices of real or complex numbers. Built for the CSE231s course.
 
+## Files
+
+| File | What it does |
+|---|---|
+| [`include/Complex.h`](include/Complex.h) | Declares the `Complex` class |
+| [`src/Complex.cpp`](src/Complex.cpp) | Complex addition, subtraction, multiplication and division |
+| [`include/Matrix.h`](include/Matrix.h) | Declares the `Matrix` class |
+| [`src/Matrix.cpp`](src/Matrix.cpp) | Stores matrices, parses input and formats output |
+| [`include/Operations.h`](include/Operations.h) | Declares the matrix operations |
+| [`src/Operations.cpp`](src/Operations.cpp) | Implements the matrix operations |
+| [`src/main.cpp`](src/main.cpp) | Reads the input and runs the chosen operation |
+| [`examples/parser_demo.cpp`](examples/parser_demo.cpp) | Demonstrates matrix parsing and formatting |
+
 ## Features
 
 - Addition, subtraction and multiplication
@@ -10,6 +23,8 @@ A C++ console program that performs operations on matrices of real or complex nu
 - Determinant (cofactor expansion)
 - Inverse (Gauss-Jordan elimination with partial pivoting)
 - Prints `ERROR` for invalid input or impossible operations
+
+## Usage
 
 The program reads from standard input and does not print prompts:
 
