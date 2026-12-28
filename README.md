@@ -6,25 +6,16 @@ A C++ console program that performs operations on matrices of real or complex nu
 
 | File | What it does |
 |---|---|
-| [`include/Complex.h`](include/Complex.h) | Declares the `Complex` class |
-| [`src/Complex.cpp`](src/Complex.cpp) | Complex arithmetic |
-| [`include/Matrix.h`](include/Matrix.h) | Declares the `Matrix` class |
-| [`src/Matrix.cpp`](src/Matrix.cpp) | Matrix storage, parsing and output |
-| [`include/Operations.h`](include/Operations.h) | Declares the matrix operations |
-| [`src/Operations.cpp`](src/Operations.cpp) | Implements the matrix operations |
-| [`src/main.cpp`](src/main.cpp) | Reads input and runs the chosen operation |
-| [`examples/parser_demo.cpp`](examples/parser_demo.cpp) | Demonstrates parsing and formatting |
+| [`include/Complex.h`](Complex.h) | Declares the `Complex` class |
+| [`src/Complex.cpp`](Complex.cpp) | Complex arithmetic |
+| [`include/Matrix.h`](Matrix.h) | Declares the `Matrix` class |
+| [`src/Matrix.cpp`](Matrix.cpp) | Matrix storage, parsing and output |
+| [`include/Operations.h`](Operations.h) | Declares the matrix operations |
+| [`src/Operations.cpp`](Operations.cpp) | Implements the matrix operations |
+| [`src/test_main_1.cpp`](test_main_1.cpp) | Show tests Ibrahim Ahmed & Omar Wael contribution  |
+| [`src/test_main_2.cpp`](test_main_2.cpp) | Show tests of Yossef Ahmed , Ahmed Mohamed , Omar Yousry  contribution  |
+| [`src/main.cpp`](main.cpp) | Reads input and runs the chosen operation |
 
-## Build and run
-
-Requires CMake 3.15+ and a C++17 compiler.
-
-```bash
-cmake -S . -B build
-cmake --build build --config Release
-```
-
-Run `./build/matrix` (Linux/macOS) or `.\build\Release\matrix.exe` (Windows with Visual Studio).
 
 ## Usage
 
