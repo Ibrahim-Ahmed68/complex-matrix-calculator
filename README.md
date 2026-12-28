@@ -7,44 +7,30 @@ A C++ console program that performs operations on matrices of real or complex nu
 | File | What it does |
 |---|---|
 | [`include/Complex.h`](include/Complex.h) | Declares the `Complex` class |
-| [`src/Complex.cpp`](src/Complex.cpp) | Complex addition, subtraction, multiplication and division |
+| [`src/Complex.cpp`](src/Complex.cpp) | Complex arithmetic |
 | [`include/Matrix.h`](include/Matrix.h) | Declares the `Matrix` class |
-| [`src/Matrix.cpp`](src/Matrix.cpp) | Stores matrices, parses input and formats output |
+| [`src/Matrix.cpp`](src/Matrix.cpp) | Matrix storage, parsing and output |
 | [`include/Operations.h`](include/Operations.h) | Declares the matrix operations |
 | [`src/Operations.cpp`](src/Operations.cpp) | Implements the matrix operations |
-| [`src/main.cpp`](src/main.cpp) | Reads the input and runs the chosen operation |
-| [`examples/parser_demo.cpp`](examples/parser_demo.cpp) | Demonstrates matrix parsing and formatting |
+| [`src/main.cpp`](src/main.cpp) | Reads input and runs the chosen operation |
+| [`examples/parser_demo.cpp`](examples/parser_demo.cpp) | Demonstrates parsing and formatting |
 
-## Features
+## Build and run
 
-- Addition, subtraction and multiplication
-- Division (A × B⁻¹)
-- Transpose and positive integer powers
-- Determinant (cofactor expansion)
-- Inverse (Gauss-Jordan elimination with partial pivoting)
-- Prints `ERROR` for invalid input or impossible operations
+Requires CMake 3.15+ and a C++17 compiler.
+
+```bash
+cmake -S . -B build
+cmake --build build --config Release
+```
+
+Run `./build/matrix` (Linux/macOS) or `.\build\Release\matrix.exe` (Windows with Visual Studio).
 
 ## Usage
 
-The program reads from standard input and does not print prompts:
+Enter the first matrix, then an operator, then a second matrix (for `+ - * /`) or an integer exponent (for `^`). Other operators: `T` transpose, `D` determinant, `I` inverse.
 
-1. The first matrix
-2. An operator
-3. A second matrix (for `+ - * /`) or an integer exponent (for `^`)
-
-| Operator | Operation |
-|---|---|
-| `+` `-` `*` `/` | Add, subtract, multiply, divide |
-| `T` | Transpose |
-| `^` | Power |
-| `D` | Determinant |
-| `I` | Inverse |
-
-**Matrix format:** wrap the matrix in `[ ]`, separate elements with exactly one space and rows with `;`. Complex values look like `3`, `-2.5`, `i`, `4i` or `1+2i`.
-
-### Examples
-
-Addition
+Separate elements with one space and rows with `;`.
 
 ```text
 Input:
@@ -56,30 +42,7 @@ Output:
 [6 8;10 12]
 ```
 
-Complex multiplication
+## Limitations
 
-```text
-Input:
-[1+2i 3;4 5i]
-*
-[2 0;0 i]
-
-Output:
-[2+4i 3i;8 -5]
-```
-
-Inverse
-
-```text
-Input:
-[1 2;3 4]
-I
-
-Output:
-[-2 1;1.5 -0.5]
-```
-## Team
-
-- Ibrahim 2500114: `Complex` class, `Matrix` class, parser demo
-- Ahmed Mohamed 2500109:
-
+- Maximum size is 100×100; inverse and division work up to 50×50
+- Determinant becomes very slow for larger matrices
