@@ -32,8 +32,3 @@ Input:
 Output:
 [6 8;10 12]
 ```
-
-## Limitations
-
-- Maximum size is 100×100; inverse and division work up to 50×50
-- Determinant becomes very slow for larger matrices
